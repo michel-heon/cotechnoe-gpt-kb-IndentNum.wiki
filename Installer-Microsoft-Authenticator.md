@@ -15,5 +15,8 @@ Pour renforcer la sécurité de votre compte Microsoft, il est recommandé d'act
    - Désormais, lors de vos connexions, vous recevrez une notification sur votre application Authenticator pour approuver la tentative de connexion.
 
 Pour une démonstration visuelle de cette procédure, vous pouvez consulter la vidéo suivante :
+Attention! cette vidéo est pour les étudiants du Cegep De Drummondville. Vous devez transposer les informations à notre domaine, ex:
+nom.prenom@pcqnum.onmicrosoft.com
 
+. 
 [Comment configurer l'authentification multifactorielle avec Microsoft Authenticator](https://www.youtube.com/watch?v=QWkvlPXH8rI&utm_source=chatgpt.com)
